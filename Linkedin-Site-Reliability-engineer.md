@@ -1,4 +1,4 @@
-###coding
+### coding
 * The coding round is easy. 5 questions. One had to be done by recursion, others were on text processing. It was on coderpad.io. You can use any language you want to code.
 * coding interview covering log parsing and HTTP requests.
 * Describe the relationship between a class and an object
@@ -159,6 +159,6 @@
 * First we started with operating system - questions about paging, swapping, what is virtual memory etc. Then Computer Networks - What is difference between tcp/udp, which one is used in live streaming and paid subscriptions. How connection is established between nodes etc. In Java, he asked me the internal working of garbage collector and finally how B-Tree works internally and need of threading.
 * He has also asked some basic DNS lookup question, linux questions about what system calls related to listing files and what tool you can use to check I/O load. * HTTP browser request, how to monitor a website, to distribute loads of files fast and accurrately.
 
-###generic
+### generic
 * What is the most rewarding problem that you've overcome in your work?
 * What problem did you solve in your career that you are most proud of.
